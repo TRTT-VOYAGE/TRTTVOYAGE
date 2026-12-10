@@ -115,6 +115,13 @@ Proposed locale prefixes: `/en/`, `/bn/`, `/it/`, `/ar/`, `/hi/`, `/es/`, `/fr/`
 | 5 | Vercel / Cloudflare deployment design and staging verification | TODO |
 | 6 | Production cutover, only after explicit Owner approval | BLOCKED / OWNER APPROVAL REQUIRED |
 
+## Official public repository directory
+
+The public portfolio index lists the ten public repositories. Private repositories are intentionally excluded from public navigation.
+
+- [Open the Official Public Repository Directory](docs/OFFICIAL-PUBLIC-REPOSITORY-DIRECTORY-V1.md)
+
+
 ## Repository map
 
 - [Master Architecture Blueprint](docs/TRTTVOYAGE-HUB-MASTER-BLUEPRINT-V1.md)
