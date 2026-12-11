@@ -138,3 +138,9 @@ The public portfolio index lists the ten public repositories. Private repositori
 **ONE ENTRY POINT · MANY INDEPENDENT DESTINATIONS · HUMAN OWNER**
 
 </div>
+
+---
+
+## Copyright — 2027
+
+© 2027 TRTT VOYAGE. All rights reserved for original TRTT Voyage materials in this repository. Third-party materials remain subject to their respective copyrights, licences, and attribution requirements.
