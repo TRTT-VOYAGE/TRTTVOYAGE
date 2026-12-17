@@ -189,3 +189,15 @@ The six official hub artwork previews below link to each hub's own README. These
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+---
+
+## Public Spider Web Connection
+
+- **Public directory:** [TRTT Voyage Spider Web](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html)
+- **Repository role:** Central public entry-point and ecosystem navigation hub
+- **Directory relationship:** Public portfolio listing and navigation only.
+- **Technical dependency:** `false` — this listing does not establish runtime, API, shared-data, deployment, or automated workflow integration.
+- **Registry source:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json)
+
+This repository describes the intended Hub and route architecture. The directory listing does not mean planned routes, deployment, or live integrations are implemented. The directory link is a discovery aid, not a claim of production readiness, external validation, search ranking, or technical integration.
